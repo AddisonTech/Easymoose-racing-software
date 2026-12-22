@@ -1,0 +1,30 @@
+# Runs the test suite on every push to main and every pull request.
+# Linux matches the Raspberry Pi this runs on, and Python 3.11 is the oldest
+# version the README supports. No reader or other hardware is needed.
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Install
+        run: python -m pip install -r requirements.txt
+
+      - name: Test
+        run: python -m pytest
