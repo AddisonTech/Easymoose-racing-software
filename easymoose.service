@@ -10,7 +10,7 @@
 
 [Unit]
 Description=Easymoose race timing console
-Documentation=https://github.com/AddisonTech/Easymoose-racing-software
+Documentation=https://github.com/AddisonTech/Easymoose_racing_software
 After=network-online.target
 Wants=network-online.target
 
@@ -18,8 +18,8 @@ Wants=network-online.target
 Type=simple
 User=pi
 Group=pi
-WorkingDirectory=/home/pi/Easymoose-racing-software
-ExecStart=/home/pi/Easymoose-racing-software/run.sh --reader-host 192.168.1.50
+WorkingDirectory=/home/pi/Easymoose_racing_software
+ExecStart=/home/pi/Easymoose_racing_software/run.sh --reader-host 192.168.1.50
 Restart=on-failure
 RestartSec=5
 # Race data is the whole point of the machine; never let a crash loop take it.

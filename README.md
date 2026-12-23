@@ -35,8 +35,8 @@ change it there and nothing else needs to know.
 
 ## Install
 
-    git clone https://github.com/AddisonTech/Easymoose-racing-software.git
-    cd Easymoose-racing-software
+    git clone https://github.com/AddisonTech/Easymoose_racing_software.git
+    cd Easymoose_racing_software
     python3 -m venv .venv
     .venv/bin/pip install -r requirements.txt
 
